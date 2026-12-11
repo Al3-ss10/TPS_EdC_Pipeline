@@ -15,13 +15,36 @@ jobs:
       name: github-pages
     steps:
       - uses: actions/checkout@v4
+
       - name: Check for placeholder text
         run: |
           if grep -rn -e "Lorem ipsum" -e "TODO" --include="*.html" .; then
             echo "Placeholder text found: fix it before publishing"
             exit 1
           fi
+      
+      - name: Check if HTML file exists
+        run: |
+          if [ ! -f "./index.html" ]; then
+            echo "HTML file not found!"
+            exit 1
+          fi
+
+      - name: Check for errors in HTML
+        run: npx --yes html-validate "**/*.html"
+
+      - name: Check if CSS file exists
+        run: |
+          if ! find . -type f -name "*.css" | grep -q .; then
+            echo "CSS file not found!"
+            exit 1
+          fi
+
+      - name: Check for errors in CSS
+        run: npx --yes stylelint "**/*.css"
+        # stylelintrc.json controlla i file CSS
+
       - uses: actions/upload-pages-artifact@v4
         with:
           path: .
-      - uses: actions/deploy-pages@v4 
+      - uses: actions/deploy-pages@v4
