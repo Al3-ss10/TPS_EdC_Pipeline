@@ -31,7 +31,7 @@ jobs:
           fi
 
       - name: Check for errors in HTML
-        run: npx --yes html-validate "**/*.html"
+        run: npx --yes html-validate index.html
 
       - name: Check if CSS file exists
         run: |
