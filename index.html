@@ -1,11 +1,12 @@
 <!DOCTYPE html>
 <html lang="it">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>MaliColo: identità digitale 2026/2027</title>
 
-<!--
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MaliColo: identità digitale 2026/2027</title>
+
+  <!--
   BOOTSTRAP ITALIA
   Tema ufficiale basato su Bootstrap 5, sviluppato da Developers Italia / AGID
   per i siti e servizi digitali della Pubblica Amministrazione.
@@ -13,429 +14,487 @@
   Qui carichiamo la versione compilata (CSS) direttamente da CDN jsDelivr,
   così non serve installare nulla via npm per usare il sito.
 -->
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-italia@2.18.2/dist/css/bootstrap-italia.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-italia@2.18.2/dist/css/bootstrap-italia.min.css">
 
-<!-- Il nostro foglio di stile, caricato DOPO quello di Bootstrap Italia
+  <!-- Il nostro foglio di stile, caricato DOPO quello di Bootstrap Italia
      così le nostre regole (poche, mirate) possono sovrascrivere quelle di base. -->
-<link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-<!-- =========================================================
+  <!-- =========================================================
      NAVIGAZIONE FISSA
      Markup standard Bootstrap 5 (navbar + navbar-toggler per mobile):
      Bootstrap Italia lo restyla automaticamente con i suoi colori e font.
      ========================================================= -->
-<header class="navbar navbar-expand-lg bg-white shadow-sm fixed-top" id="navbar">
-  <div class="container">
-    <a class="navbar-brand fw-bold" href="#hero">
-      MaliColo <small class="text-muted fw-normal ms-1">2026/2027</small>
-    </a>
+  <header class="navbar navbar-expand-lg bg-white shadow-sm fixed-top" id="navbar">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#hero">
+        MaliColo <small class="text-muted fw-normal ms-1">2026/2027</small>
+      </a>
 
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
-            data-bs-target="#navMenu" aria-controls="navMenu"
-            aria-expanded="false" aria-label="Apri/chiudi menu">
-      <span class="navbar-toggler-icon"></span>
-    </button>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu"
+        aria-controls="navMenu" aria-expanded="false" aria-label="Apri/chiudi menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
 
-    <div class="collapse navbar-collapse" id="navMenu">
-      <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-4 mt-3 mt-lg-0">
-        <li class="nav-item">
-          <a class="nav-link" href="#problema" data-it="Il problema" data-en="The problem">Il problema</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link" href="#motivazioni" data-it="Le ragioni" data-en="The reasons">Le ragioni</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link" href="#azione" data-it="Agisci ora" data-en="Act now">Agisci ora</a>
-        </li>
-        <li class="nav-item mt-2 mt-lg-0">
-          <button id="lang-toggle" class="btn btn-outline-primary btn-sm rounded-pill" type="button"
-                  aria-label="Cambia lingua / Switch language">
-            <span id="lang-toggle-label">EN</span>
-          </button>
-        </li>
-      </ul>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-4 mt-3 mt-lg-0">
+          <li class="nav-item">
+            <a class="nav-link" href="#problema" data-it="Il problema" data-en="The problem">Il problema</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#motivazioni" data-it="Le ragioni" data-en="The reasons">Le ragioni</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#azione" data-it="Agisci ora" data-en="Act now">Agisci ora</a>
+          </li>
+          <li class="nav-item mt-2 mt-lg-0">
+            <button id="lang-toggle" class="btn btn-outline-primary btn-sm rounded-pill" type="button"
+              aria-label="Cambia lingua / Switch language">
+              <span id="lang-toggle-label">EN</span>
+            </button>
+          </li>
+        </ul>
+      </div>
     </div>
-  </div>
-</header>
+  </header>
 
-<main>
+  <main>
 
-<!-- =========================================================
+    <!-- =========================================================
      1. HERO
      ========================================================= -->
-<section id="hero" class="hero-section">
-  <div class="container">
-    <div class="row justify-content-center text-center fade-section">
-      <div class="col-lg-9">
+    <section id="hero" class="hero-section">
+      <div class="container">
+        <div class="row justify-content-center text-center fade-section">
+          <div class="col-lg-9">
 
-        <span class="badge-soft mb-3"
-              data-it="Regolamento (UE) 2024/1183 — eIDAS 2.0"
+            <span class="badge-soft mb-3" data-it="Regolamento (UE) 2024/1183 — eIDAS 2.0"
               data-en="Regulation (EU) 2024/1183 — eIDAS 2.0">Regolamento (UE) 2024/1183 — eIDAS 2.0</span>
 
-        <h1 class="display-5 fw-bold mb-3"
-            data-it="Un'unica identità digitale. Uno Stato più sicuro, più efficiente, più vicino ai cittadini."
-            data-en="One single digital identity. A safer, more efficient State, closer to its citizens.">
-          Un'unica identità digitale. Uno Stato più sicuro, più efficiente, più vicino ai cittadini.
-        </h1>
+            <h1 class="display-5 fw-bold mb-3"
+              data-it="Un'unica identità digitale. Uno Stato più sicuro, più efficiente, più vicino ai cittadini."
+              data-en="One single digital identity. A safer, more efficient State, closer to its citizens.">
+              Un'unica identità digitale. Uno Stato più sicuro, più efficiente, più vicino ai cittadini.
+            </h1>
 
-        <p class="lead text-muted mb-4"
-           data-it="L'Unione Europea ha fissato al 24 dicembre 2026 la scadenza per rendere disponibile a ogni cittadino un portafoglio di identità digitale conforme a eIDAS 2.0. Non è più una questione tecnica: è una scelta politica che riguarda sicurezza, responsabilità e qualità dei servizi pubblici."
-           data-en="The European Union has set 24 December 2026 as the deadline for every citizen to have access to an eIDAS 2.0-compliant digital identity wallet. This is no longer a technical question: it is a political choice about security, accountability and the quality of public services.">
-          L'Unione Europea ha fissato al 24 dicembre 2026 la scadenza per rendere disponibile a ogni cittadino un portafoglio di identità digitale conforme a eIDAS 2.0. Non è più una questione tecnica: è una scelta politica che riguarda sicurezza, responsabilità e qualità dei servizi pubblici.
-        </p>
+            <p class="lead text-muted mb-4"
+              data-it="L'Unione Europea ha fissato al 24 dicembre 2026 la scadenza per rendere disponibile a ogni cittadino un portafoglio di identità digitale conforme a eIDAS 2.0. Non è più una questione tecnica: è una scelta politica che riguarda sicurezza, responsabilità e qualità dei servizi pubblici."
+              data-en="The European Union has set 24 December 2026 as the deadline for every citizen to have access to an eIDAS 2.0-compliant digital identity wallet. This is no longer a technical question: it is a political choice about security, accountability and the quality of public services.">
+              L'Unione Europea ha fissato al 24 dicembre 2026 la scadenza per rendere disponibile a ogni cittadino un
+              portafoglio di identità digitale conforme a eIDAS 2.0. Non è più una questione tecnica: è una scelta
+              politica che riguarda sicurezza, responsabilità e qualità dei servizi pubblici.
+            </p>
 
-        <div class="d-flex flex-wrap justify-content-center gap-3 mb-5">
-          <a href="#azione" class="btn btn-primary btn-lg rounded-pill"
-             data-it="Scopri perché agire ora" data-en="See why act now">Scopri perché agire ora</a>
-          <a href="#motivazioni" class="btn btn-outline-primary btn-lg rounded-pill"
-             data-it="Vedi i vantaggi" data-en="See the benefits">Vedi i vantaggi</a>
+            <div class="d-flex flex-wrap justify-content-center gap-3 mb-5">
+              <a href="#azione" class="btn btn-primary btn-lg rounded-pill" data-it="Scopri perché agire ora"
+                data-en="See why act now">Scopri perché agire ora</a>
+              <a href="#motivazioni" class="btn btn-outline-primary btn-lg rounded-pill" data-it="Vedi i vantaggi"
+                data-en="See the benefits">Vedi i vantaggi</a>
+            </div>
+
+            <!-- Statistiche reali, fonti indicate nel footer -->
+            <div class="row row-cols-1 row-cols-md-3 g-4 border-top pt-4">
+              <div class="col">
+                <div class="stat-number">43,4M</div>
+                <div class="stat-label" data-it="identità SPID rilasciate (set. 2026)"
+                  data-en="SPID identities issued (Sep 2026)">identità SPID rilasciate (set. 2026)</div>
+              </div>
+              <div class="col">
+                <div class="stat-number">24/27</div>
+                <div class="stat-label" data-it="Stati UE in ritardo sulla scadenza EUDI Wallet"
+                  data-en="EU States behind on the EUDI Wallet deadline">Stati UE in ritardo sulla scadenza EUDI Wallet
+                </div>
+              </div>
+              <div class="col">
+                <div class="stat-number">56%</div>
+                <div class="stat-label" data-it="dei cittadini italiani interessati all'EUDI Wallet"
+                  data-en="of Italian citizens interested in the EUDI Wallet">dei cittadini italiani interessati
+                  all'EUDI Wallet</div>
+              </div>
+            </div>
+
+          </div>
         </div>
-
-        <!-- Statistiche reali, fonti indicate nel footer -->
-        <div class="row row-cols-1 row-cols-md-3 g-4 border-top pt-4">
-          <div class="col">
-            <div class="stat-number">43,4M</div>
-            <div class="stat-label" data-it="identità SPID rilasciate (set. 2026)" data-en="SPID identities issued (Sep 2026)">identità SPID rilasciate (set. 2026)</div>
-          </div>
-          <div class="col">
-            <div class="stat-number">24/27</div>
-            <div class="stat-label" data-it="Stati UE in ritardo sulla scadenza EUDI Wallet" data-en="EU States behind on the EUDI Wallet deadline">Stati UE in ritardo sulla scadenza EUDI Wallet</div>
-          </div>
-          <div class="col">
-            <div class="stat-number">56%</div>
-            <div class="stat-label" data-it="dei cittadini italiani interessati all'EUDI Wallet" data-en="of Italian citizens interested in the EUDI Wallet">dei cittadini italiani interessati all'EUDI Wallet</div>
-          </div>
-        </div>
-
       </div>
-    </div>
-  </div>
-</section>
+    </section>
 
-<!-- =========================================================
+    <!-- =========================================================
      2. IL PROBLEMA
      ========================================================= -->
-<section id="problema" class="section-padding bg-light">
-  <div class="container fade-section">
-    <h2 class="text-center fw-bold mb-3"
-        data-it="Un sistema frammentato è un sistema vulnerabile"
-        data-en="A fragmented system is a vulnerable system">
-      Un sistema frammentato è un sistema vulnerabile
-    </h2>
+    <section id="problema" class="section-padding bg-light">
+      <div class="container fade-section">
+        <h2 class="text-center fw-bold mb-3" data-it="Un sistema frammentato è un sistema vulnerabile"
+          data-en="A fragmented system is a vulnerable system">
+          Un sistema frammentato è un sistema vulnerabile
+        </h2>
 
-    <p class="lead text-muted text-center mx-auto mb-5" style="max-width: 720px;"
-       data-it="Oggi un cittadino medio gestisce decine di account diversi per accedere a servizi pubblici e privati: fisco, sanità, scuola, anagrafe, servizi comunali. Ogni account è una password da ricordare, un punto debole da proteggere, un potenziale varco per chi vuole rubare un'identità o agire online senza essere identificato."
-       data-en="Today, the average citizen manages dozens of separate accounts to access public and private services: tax, healthcare, education, civil registry, municipal services. Every account is a password to remember, a weak point to defend, a potential gap for identity theft or for acting online without being identified.">
-      Oggi un cittadino medio gestisce decine di account diversi per accedere a servizi pubblici e privati: fisco, sanità, scuola, anagrafe, servizi comunali. Ogni account è una password da ricordare, un punto debole da proteggere, un potenziale varco per chi vuole rubare un'identità o agire online senza essere identificato.
-    </p>
+        <p class="lead text-muted text-center mx-auto mb-5" style="max-width: 720px;"
+          data-it="Oggi un cittadino medio gestisce decine di account diversi per accedere a servizi pubblici e privati: fisco, sanità, scuola, anagrafe, servizi comunali. Ogni account è una password da ricordare, un punto debole da proteggere, un potenziale varco per chi vuole rubare un'identità o agire online senza essere identificato."
+          data-en="Today, the average citizen manages dozens of separate accounts to access public and private services: tax, healthcare, education, civil registry, municipal services. Every account is a password to remember, a weak point to defend, a potential gap for identity theft or for acting online without being identified.">
+          Oggi un cittadino medio gestisce decine di account diversi per accedere a servizi pubblici e privati: fisco,
+          sanità, scuola, anagrafe, servizi comunali. Ogni account è una password da ricordare, un punto debole da
+          proteggere, un potenziale varco per chi vuole rubare un'identità o agire online senza essere identificato.
+        </p>
 
-    <div class="row row-cols-1 row-cols-md-2 g-4">
-      <div class="col">
-        <div class="card h-100 border-0 shadow-sm p-2">
-          <div class="card-body">
-            <h3 class="h5 fw-bold" data-it="Credenziali moltiplicate" data-en="Multiplied credentials">Credenziali moltiplicate</h3>
-            <p class="text-muted mb-0"
-               data-it="Decine di login diversi aumentano la superficie di attacco e la probabilità di password deboli o riutilizzate."
-               data-en="Dozens of different logins increase the attack surface and the likelihood of weak or reused passwords.">
-              Decine di login diversi aumentano la superficie di attacco e la probabilità di password deboli o riutilizzate.
-            </p>
+        <div class="row row-cols-1 row-cols-md-2 g-4">
+          <div class="col">
+            <div class="card h-100 border-0 shadow-sm p-2">
+              <div class="card-body">
+                <h3 class="h5 fw-bold" data-it="Credenziali moltiplicate" data-en="Multiplied credentials">Credenziali
+                  moltiplicate</h3>
+                <p class="text-muted mb-0"
+                  data-it="Decine di login diversi aumentano la superficie di attacco e la probabilità di password deboli o riutilizzate."
+                  data-en="Dozens of different logins increase the attack surface and the likelihood of weak or reused passwords.">
+                  Decine di login diversi aumentano la superficie di attacco e la probabilità di password deboli o
+                  riutilizzate.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="card h-100 border-0 shadow-sm p-2">
+              <div class="card-body">
+                <h3 class="h5 fw-bold" data-it="Anonimato tecnico" data-en="Technical anonymity">Anonimato tecnico</h3>
+                <p class="text-muted mb-0"
+                  data-it="Sistemi non interoperabili rendono più difficile risalire a chi commette reati online, rallentando le indagini."
+                  data-en="Non-interoperable systems make it harder to trace who commits crimes online, slowing down investigations.">
+                  Sistemi non interoperabili rendono più difficile risalire a chi commette reati online, rallentando le
+                  indagini.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="card h-100 border-0 shadow-sm p-2">
+              <div class="card-body">
+                <h3 class="h5 fw-bold" data-it="Dati dispersi" data-en="Scattered data">Dati dispersi</h3>
+                <p class="text-muted mb-0"
+                  data-it="Le informazioni dei cittadini sono distribuite tra decine di fornitori privati, con standard di protezione disomogenei."
+                  data-en="Citizens' information is scattered across dozens of private providers, with inconsistent protection standards.">
+                  Le informazioni dei cittadini sono distribuite tra decine di fornitori privati, con standard di
+                  protezione disomogenei.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="card h-100 border-0 shadow-sm p-2">
+              <div class="card-body">
+                <h3 class="h5 fw-bold" data-it="Scadenza europea incombente" data-en="Looming European deadline">
+                  Scadenza europea incombente</h3>
+                <p class="text-muted mb-0"
+                  data-it="Entro il 24 dicembre 2026 ogni Stato membro dovrà offrire un EUDI Wallet pienamente conforme: solo 3 Paesi su 27 lo hanno già attivato."
+                  data-en="By 24 December 2026 every Member State must offer a fully compliant EUDI Wallet: only 3 out of 27 countries have activated it so far.">
+                  Entro il 24 dicembre 2026 ogni Stato membro dovrà offrire un EUDI Wallet pienamente conforme: solo 3
+                  Paesi su 27 lo hanno già attivato.
+                </p>
+              </div>
+            </div>
           </div>
         </div>
       </div>
-      <div class="col">
-        <div class="card h-100 border-0 shadow-sm p-2">
-          <div class="card-body">
-            <h3 class="h5 fw-bold" data-it="Anonimato tecnico" data-en="Technical anonymity">Anonimato tecnico</h3>
-            <p class="text-muted mb-0"
-               data-it="Sistemi non interoperabili rendono più difficile risalire a chi commette reati online, rallentando le indagini."
-               data-en="Non-interoperable systems make it harder to trace who commits crimes online, slowing down investigations.">
-              Sistemi non interoperabili rendono più difficile risalire a chi commette reati online, rallentando le indagini.
-            </p>
-          </div>
-        </div>
-      </div>
-      <div class="col">
-        <div class="card h-100 border-0 shadow-sm p-2">
-          <div class="card-body">
-            <h3 class="h5 fw-bold" data-it="Dati dispersi" data-en="Scattered data">Dati dispersi</h3>
-            <p class="text-muted mb-0"
-               data-it="Le informazioni dei cittadini sono distribuite tra decine di fornitori privati, con standard di protezione disomogenei."
-               data-en="Citizens' information is scattered across dozens of private providers, with inconsistent protection standards.">
-              Le informazioni dei cittadini sono distribuite tra decine di fornitori privati, con standard di protezione disomogenei.
-            </p>
-          </div>
-        </div>
-      </div>
-      <div class="col">
-        <div class="card h-100 border-0 shadow-sm p-2">
-          <div class="card-body">
-            <h3 class="h5 fw-bold" data-it="Scadenza europea incombente" data-en="Looming European deadline">Scadenza europea incombente</h3>
-            <p class="text-muted mb-0"
-               data-it="Entro il 24 dicembre 2026 ogni Stato membro dovrà offrire un EUDI Wallet pienamente conforme: solo 3 Paesi su 27 lo hanno già attivato."
-               data-en="By 24 December 2026 every Member State must offer a fully compliant EUDI Wallet: only 3 out of 27 countries have activated it so far.">
-              Entro il 24 dicembre 2026 ogni Stato membro dovrà offrire un EUDI Wallet pienamente conforme: solo 3 Paesi su 27 lo hanno già attivato.
-            </p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
+    </section>
 
-<!-- =========================================================
+    <!-- =========================================================
      3. LE MOTIVAZIONI (card tematiche)
      ========================================================= -->
-<section id="motivazioni" class="section-padding">
-  <div class="container fade-section">
-    <h2 class="text-center fw-bold mb-3"
-        data-it="Perché l'identità digitale unificata è una priorità di governo"
-        data-en="Why a unified digital identity is a governing priority">
-      Perché l'identità digitale unificata è una priorità di governo
-    </h2>
-    <p class="lead text-muted text-center mx-auto mb-5" style="max-width: 640px;"
-       data-it="Sei motivazioni concrete, rivolte a chi ha la responsabilità di decidere."
-       data-en="Six concrete reasons, addressed to those responsible for deciding.">
-      Sei motivazioni concrete, rivolte a chi ha la responsabilità di decidere.
-    </p>
+    <section id="motivazioni" class="section-padding">
+      <div class="container fade-section">
+        <h2 class="text-center fw-bold mb-3" data-it="Perché l'identità digitale unificata è una priorità di governo"
+          data-en="Why a unified digital identity is a governing priority">
+          Perché l'identità digitale unificata è una priorità di governo
+        </h2>
+        <p class="lead text-muted text-center mx-auto mb-5" style="max-width: 640px;"
+          data-it="Sei motivazioni concrete, rivolte a chi ha la responsabilità di decidere."
+          data-en="Six concrete reasons, addressed to those responsible for deciding.">
+          Sei motivazioni concrete, rivolte a chi ha la responsabilità di decidere.
+        </p>
 
-    <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+        <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
 
-      <!-- Card 1: Sicurezza -->
-      <div class="col">
-        <div class="card h-100 border-0 shadow-sm p-3 fade-section">
-          <div class="card-body">
-            <div class="card-icon mb-3" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3l7 3v5c0 4.5-3 8.5-7 10-4-1.5-7-5.5-7-10V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg>
+          <!-- Card 1: Sicurezza -->
+          <div class="col">
+            <div class="card h-100 border-0 shadow-sm p-3 fade-section">
+              <div class="card-body">
+                <div class="card-icon mb-3" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <path d="M12 3l7 3v5c0 4.5-3 8.5-7 10-4-1.5-7-5.5-7-10V6l7-3z" />
+                    <path d="M9 12l2 2 4-4" />
+                  </svg>
+                </div>
+                <h3 class="h5 fw-bold" data-it="Sicurezza online reale" data-en="Real online security">Sicurezza online
+                  reale</h3>
+                <p class="text-muted mb-0"
+                  data-it="Un'identità digitale certificata dallo Stato, basata su standard crittografici comuni (ARF, ETSI), riduce drasticamente le superfici di attacco rispetto a decine di sistemi di login separati e non verificati."
+                  data-en="A state-certified digital identity, built on common cryptographic standards (ARF, ETSI), drastically reduces attack surfaces compared to dozens of separate, unverified login systems.">
+                  Un'identità digitale certificata dallo Stato, basata su standard crittografici comuni (ARF, ETSI),
+                  riduce drasticamente le superfici di attacco rispetto a decine di sistemi di login separati e non
+                  verificati.
+                </p>
+              </div>
             </div>
-            <h3 class="h5 fw-bold" data-it="Sicurezza online reale" data-en="Real online security">Sicurezza online reale</h3>
-            <p class="text-muted mb-0"
-               data-it="Un'identità digitale certificata dallo Stato, basata su standard crittografici comuni (ARF, ETSI), riduce drasticamente le superfici di attacco rispetto a decine di sistemi di login separati e non verificati."
-               data-en="A state-certified digital identity, built on common cryptographic standards (ARF, ETSI), drastically reduces attack surfaces compared to dozens of separate, unverified login systems.">
-              Un'identità digitale certificata dallo Stato, basata su standard crittografici comuni (ARF, ETSI), riduce drasticamente le superfici di attacco rispetto a decine di sistemi di login separati e non verificati.
-            </p>
           </div>
+
+          <!-- Card 2: Contrasto al crimine -->
+          <div class="col">
+            <div class="card h-100 border-0 shadow-sm p-3 fade-section">
+              <div class="card-body">
+                <div class="card-icon mb-3" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <path d="M3 12h4l3 8 4-16 3 8h4" />
+                  </svg>
+                </div>
+                <h3 class="h5 fw-bold" data-it="Tracciabilità e contrasto al crimine"
+                  data-en="Traceability and crime prevention">Tracciabilità e contrasto al crimine</h3>
+                <p class="text-muted mb-0"
+                  data-it="Sapere chi fa cosa online è la condizione necessaria per contrastare incitamento a delinquere, istigazione al suicidio e adescamento di minori. Un'identità verificata accelera le indagini e scoraggia chi oggi conta sull'anonimato per agire impunemente."
+                  data-en="Knowing who does what online is the necessary condition to counter incitement to crime, incitement to suicide and the grooming of minors. A verified identity speeds up investigations and discourages those who today rely on anonymity to act with impunity.">
+                  Sapere chi fa cosa online è la condizione necessaria per contrastare incitamento a delinquere,
+                  istigazione al suicidio e adescamento di minori. Un'identità verificata accelera le indagini e
+                  scoraggia chi oggi conta sull'anonimato per agire impunemente.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 3: Furto d'identità -->
+          <div class="col">
+            <div class="card h-100 border-0 shadow-sm p-3 fade-section">
+              <div class="card-body">
+                <div class="card-icon mb-3" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <rect x="4" y="10" width="16" height="10" rx="2" />
+                    <path d="M8 10V7a4 4 0 118 0v3" />
+                  </svg>
+                </div>
+                <h3 class="h5 fw-bold" data-it="Meno furti d'identità" data-en="Fewer identity thefts">Meno furti
+                  d'identità</h3>
+                <p class="text-muted mb-0"
+                  data-it="Centralizzare l'autenticazione su un unico sistema certificato, invece di decine di database privati con livelli di sicurezza diversi, riduce i punti d'ingresso disponibili a chi tenta di impersonare un cittadino."
+                  data-en="Centralising authentication on a single certified system, instead of dozens of private databases with inconsistent security, reduces the entry points available to those attempting to impersonate a citizen.">
+                  Centralizzare l'autenticazione su un unico sistema certificato, invece di decine di database privati
+                  con livelli di sicurezza diversi, riduce i punti d'ingresso disponibili a chi tenta di impersonare un
+                  cittadino.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 4: Servizi pubblici -->
+          <div class="col">
+            <div class="card h-100 border-0 shadow-sm p-3 fade-section">
+              <div class="card-body">
+                <div class="card-icon mb-3" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <path d="M4 21V9l8-6 8 6v12" />
+                    <path d="M9 21v-6h6v6" />
+                  </svg>
+                </div>
+                <h3 class="h5 fw-bold" data-it="Accesso semplificato ai servizi pubblici"
+                  data-en="Simplified access to public services">Accesso semplificato ai servizi pubblici</h3>
+                <p class="text-muted mb-0"
+                  data-it="Sanità, fisco, scuola, anagrafe: se ben progettata, una piattaforma unica riduce tempi di attesa, errori di trasmissione dei dati tra enti e costi amministrativi, migliorando la percezione dello Stato digitale."
+                  data-en="Healthcare, tax, education, civil registry: if well designed, a single platform reduces waiting times, data-transmission errors between agencies and administrative costs, improving the perception of digital government.">
+                  Sanità, fisco, scuola, anagrafe: se ben progettata, una piattaforma unica riduce tempi di attesa,
+                  errori di trasmissione dei dati tra enti e costi amministrativi, migliorando la percezione dello Stato
+                  digitale.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 5: Account unico -->
+          <div class="col">
+            <div class="card h-100 border-0 shadow-sm p-3 fade-section">
+              <div class="card-body">
+                <div class="card-icon mb-3" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <circle cx="8" cy="8" r="3" />
+                    <path d="M14 10l7-7M21 3l-2 2M19 1l2 2" />
+                    <path d="M4 21c0-3.3 2.7-6 6-6" />
+                  </svg>
+                </div>
+                <h3 class="h5 fw-bold" data-it="Un solo account, tutti i servizi" data-en="One account, every service">
+                  Un solo account, tutti i servizi</h3>
+                <p class="text-muted mb-0"
+                  data-it="Invece di decine di credenziali diverse da ricordare — una delle prime cause di incidenti di sicurezza — un unico accesso certificato semplifica la vita al cittadino e riduce l'onere di supporto per la pubblica amministrazione."
+                  data-en="Instead of dozens of different credentials to remember — one of the leading causes of security incidents — a single certified access simplifies life for citizens and reduces the support burden on public administration.">
+                  Invece di decine di credenziali diverse da ricordare — una delle prime cause di incidenti di sicurezza
+                  — un unico accesso certificato semplifica la vita al cittadino e riduce l'onere di supporto per la
+                  pubblica amministrazione.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 6: Controllo statale dei dati -->
+          <div class="col">
+            <div class="card h-100 border-0 shadow-sm p-3 fade-section">
+              <div class="card-body">
+                <div class="card-icon mb-3" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <rect x="3" y="11" width="18" height="10" rx="2" />
+                    <path d="M7 11V7a5 5 0 0110 0v4" />
+                    <circle cx="12" cy="16" r="1.5" />
+                  </svg>
+                </div>
+                <h3 class="h5 fw-bold" data-it="Nessuna vendita dei dati a terzi"
+                  data-en="No selling of data to third parties">Nessuna vendita dei dati a terzi</h3>
+                <p class="text-muted mb-0"
+                  data-it="Una piattaforma gestita centralmente dallo Stato, nel rispetto del principio di minimizzazione previsto da eIDAS 2.0, elimina l'incentivo commerciale alla vendita dei dati personali tipico di molti fornitori privati."
+                  data-en="A platform managed centrally by the State, in line with the data-minimisation principle set out in eIDAS 2.0, removes the commercial incentive to sell personal data that is typical of many private providers.">
+                  Una piattaforma gestita centralmente dallo Stato, nel rispetto del principio di minimizzazione
+                  previsto da eIDAS 2.0, elimina l'incentivo commerciale alla vendita dei dati personali tipico di molti
+                  fornitori privati.
+                </p>
+              </div>
+            </div>
+          </div>
+
         </div>
       </div>
+    </section>
 
-      <!-- Card 2: Contrasto al crimine -->
-      <div class="col">
-        <div class="card h-100 border-0 shadow-sm p-3 fade-section">
-          <div class="card-body">
-            <div class="card-icon mb-3" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 12h4l3 8 4-16 3 8h4"/></svg>
-            </div>
-            <h3 class="h5 fw-bold" data-it="Tracciabilità e contrasto al crimine" data-en="Traceability and crime prevention">Tracciabilità e contrasto al crimine</h3>
-            <p class="text-muted mb-0"
-               data-it="Sapere chi fa cosa online è la condizione necessaria per contrastare incitamento a delinquere, istigazione al suicidio e adescamento di minori. Un'identità verificata accelera le indagini e scoraggia chi oggi conta sull'anonimato per agire impunemente."
-               data-en="Knowing who does what online is the necessary condition to counter incitement to crime, incitement to suicide and the grooming of minors. A verified identity speeds up investigations and discourages those who today rely on anonymity to act with impunity.">
-              Sapere chi fa cosa online è la condizione necessaria per contrastare incitamento a delinquere, istigazione al suicidio e adescamento di minori. Un'identità verificata accelera le indagini e scoraggia chi oggi conta sull'anonimato per agire impunemente.
-            </p>
-          </div>
-        </div>
-      </div>
-
-      <!-- Card 3: Furto d'identità -->
-      <div class="col">
-        <div class="card h-100 border-0 shadow-sm p-3 fade-section">
-          <div class="card-body">
-            <div class="card-icon mb-3" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="10" width="16" height="10" rx="2"/><path d="M8 10V7a4 4 0 118 0v3"/></svg>
-            </div>
-            <h3 class="h5 fw-bold" data-it="Meno furti d'identità" data-en="Fewer identity thefts">Meno furti d'identità</h3>
-            <p class="text-muted mb-0"
-               data-it="Centralizzare l'autenticazione su un unico sistema certificato, invece di decine di database privati con livelli di sicurezza diversi, riduce i punti d'ingresso disponibili a chi tenta di impersonare un cittadino."
-               data-en="Centralising authentication on a single certified system, instead of dozens of private databases with inconsistent security, reduces the entry points available to those attempting to impersonate a citizen.">
-              Centralizzare l'autenticazione su un unico sistema certificato, invece di decine di database privati con livelli di sicurezza diversi, riduce i punti d'ingresso disponibili a chi tenta di impersonare un cittadino.
-            </p>
-          </div>
-        </div>
-      </div>
-
-      <!-- Card 4: Servizi pubblici -->
-      <div class="col">
-        <div class="card h-100 border-0 shadow-sm p-3 fade-section">
-          <div class="card-body">
-            <div class="card-icon mb-3" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 21V9l8-6 8 6v12"/><path d="M9 21v-6h6v6"/></svg>
-            </div>
-            <h3 class="h5 fw-bold" data-it="Accesso semplificato ai servizi pubblici" data-en="Simplified access to public services">Accesso semplificato ai servizi pubblici</h3>
-            <p class="text-muted mb-0"
-               data-it="Sanità, fisco, scuola, anagrafe: se ben progettata, una piattaforma unica riduce tempi di attesa, errori di trasmissione dei dati tra enti e costi amministrativi, migliorando la percezione dello Stato digitale."
-               data-en="Healthcare, tax, education, civil registry: if well designed, a single platform reduces waiting times, data-transmission errors between agencies and administrative costs, improving the perception of digital government.">
-              Sanità, fisco, scuola, anagrafe: se ben progettata, una piattaforma unica riduce tempi di attesa, errori di trasmissione dei dati tra enti e costi amministrativi, migliorando la percezione dello Stato digitale.
-            </p>
-          </div>
-        </div>
-      </div>
-
-      <!-- Card 5: Account unico -->
-      <div class="col">
-        <div class="card h-100 border-0 shadow-sm p-3 fade-section">
-          <div class="card-body">
-            <div class="card-icon mb-3" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="8" cy="8" r="3"/><path d="M14 10l7-7M21 3l-2 2M19 1l2 2"/><path d="M4 21c0-3.3 2.7-6 6-6"/></svg>
-            </div>
-            <h3 class="h5 fw-bold" data-it="Un solo account, tutti i servizi" data-en="One account, every service">Un solo account, tutti i servizi</h3>
-            <p class="text-muted mb-0"
-               data-it="Invece di decine di credenziali diverse da ricordare — una delle prime cause di incidenti di sicurezza — un unico accesso certificato semplifica la vita al cittadino e riduce l'onere di supporto per la pubblica amministrazione."
-               data-en="Instead of dozens of different credentials to remember — one of the leading causes of security incidents — a single certified access simplifies life for citizens and reduces the support burden on public administration.">
-              Invece di decine di credenziali diverse da ricordare — una delle prime cause di incidenti di sicurezza — un unico accesso certificato semplifica la vita al cittadino e riduce l'onere di supporto per la pubblica amministrazione.
-            </p>
-          </div>
-        </div>
-      </div>
-
-      <!-- Card 6: Controllo statale dei dati -->
-      <div class="col">
-        <div class="card h-100 border-0 shadow-sm p-3 fade-section">
-          <div class="card-body">
-            <div class="card-icon mb-3" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="11" width="18" height="10" rx="2"/><path d="M7 11V7a5 5 0 0110 0v4"/><circle cx="12" cy="16" r="1.5"/></svg>
-            </div>
-            <h3 class="h5 fw-bold" data-it="Nessuna vendita dei dati a terzi" data-en="No selling of data to third parties">Nessuna vendita dei dati a terzi</h3>
-            <p class="text-muted mb-0"
-               data-it="Una piattaforma gestita centralmente dallo Stato, nel rispetto del principio di minimizzazione previsto da eIDAS 2.0, elimina l'incentivo commerciale alla vendita dei dati personali tipico di molti fornitori privati."
-               data-en="A platform managed centrally by the State, in line with the data-minimisation principle set out in eIDAS 2.0, removes the commercial incentive to sell personal data that is typical of many private providers.">
-              Una piattaforma gestita centralmente dallo Stato, nel rispetto del principio di minimizzazione previsto da eIDAS 2.0, elimina l'incentivo commerciale alla vendita dei dati personali tipico di molti fornitori privati.
-            </p>
-          </div>
-        </div>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-<!-- =========================================================
+    <!-- =========================================================
      4. CALL TO ACTION FINALE
      ========================================================= -->
-<section id="azione" class="section-padding bg-primary text-white">
-  <div class="container fade-section text-center">
-    <h2 class="fw-bold text-white mb-3"
-        data-it="La scadenza è fissata. La decisione spetta a chi governa."
-        data-en="The deadline is set. The decision is yours to make.">
-      La scadenza è fissata. La decisione spetta a chi governa.
-    </h2>
-    <p class="lead text-white-50 mx-auto mb-5" style="max-width: 720px;"
-       data-it="Il 24 dicembre 2026 l'Unione Europea richiederà a ogni Stato membro un portafoglio di identità digitale pienamente operativo. Oggi solo 3 Paesi su 27 sono pronti. Ogni mese di ritardo nell'integrazione dell'identità digitale è un mese in più di account vulnerabili, crimini più difficili da perseguire e servizi pubblici meno efficienti."
-       data-en="On 24 December 2026, the European Union will require every Member State to have a fully operational digital identity wallet. Today only 3 out of 27 countries are ready. Every month of delay in integrating digital identity is another month of vulnerable accounts, harder-to-prosecute crimes, and less efficient public services.">
-      Il 24 dicembre 2026 l'Unione Europea richiederà a ogni Stato membro un portafoglio di identità digitale pienamente operativo. Oggi solo 3 Paesi su 27 sono pronti. Ogni mese di ritardo nell'integrazione dell'identità digitale è un mese in più di account vulnerabili, crimini più difficili da perseguire e servizi pubblici meno efficienti.
-    </p>
+    <section id="azione" class="section-padding bg-primary text-white">
+      <div class="container fade-section text-center">
+        <h2 class="fw-bold text-white mb-3" data-it="La scadenza è fissata. La decisione spetta a chi governa."
+          data-en="The deadline is set. The decision is yours to make.">
+          La scadenza è fissata. La decisione spetta a chi governa.
+        </h2>
+        <p class="lead text-white-50 mx-auto mb-5" style="max-width: 720px;"
+          data-it="Il 24 dicembre 2026 l'Unione Europea richiederà a ogni Stato membro un portafoglio di identità digitale pienamente operativo. Oggi solo 3 Paesi su 27 sono pronti. Ogni mese di ritardo nell'integrazione dell'identità digitale è un mese in più di account vulnerabili, crimini più difficili da perseguire e servizi pubblici meno efficienti."
+          data-en="On 24 December 2026, the European Union will require every Member State to have a fully operational digital identity wallet. Today only 3 out of 27 countries are ready. Every month of delay in integrating digital identity is another month of vulnerable accounts, harder-to-prosecute crimes, and less efficient public services.">
+          Il 24 dicembre 2026 l'Unione Europea richiederà a ogni Stato membro un portafoglio di identità digitale
+          pienamente operativo. Oggi solo 3 Paesi su 27 sono pronti. Ogni mese di ritardo nell'integrazione
+          dell'identità digitale è un mese in più di account vulnerabili, crimini più difficili da perseguire e servizi
+          pubblici meno efficienti.
+        </p>
 
-    <div class="cta-box mx-auto">
-      <ul class="cta-list text-start mx-auto mb-4">
-        <li data-it="Porta questa proposta in Parlamento o nella tua commissione di competenza." data-en="Bring this proposal to Parliament or to your relevant committee.">Porta questa proposta in Parlamento o nella tua commissione di competenza.</li>
-        <li data-it="Chiedi un piano nazionale di accelerazione verso la scadenza del 24 dicembre 2026." data-en="Request a national acceleration plan ahead of the 24 December 2026 deadline.">Chiedi un piano nazionale di accelerazione verso la scadenza del 24 dicembre 2026.</li>
-        <li data-it="Sostieni una gestione pubblica e centralizzata dei dati, senza deleghe a fornitori privati." data-en="Support public, centralised data management, without delegating to private providers.">Sostieni una gestione pubblica e centralizzata dei dati, senza deleghe a fornitori privati.</li>
-      </ul>
-      <a href="#hero" class="btn btn-light btn-lg rounded-pill fw-bold"
-         data-it="Agisci ora" data-en="Act now">Agisci ora</a>
-    </div>
-  </div>
-</section>
+        <div class="cta-box mx-auto">
+          <ul class="cta-list text-start mx-auto mb-4">
+            <li data-it="Porta questa proposta in Parlamento o nella tua commissione di competenza."
+              data-en="Bring this proposal to Parliament or to your relevant committee.">Porta questa proposta in
+              Parlamento o nella tua commissione di competenza.</li>
+            <li data-it="Chiedi un piano nazionale di accelerazione verso la scadenza del 24 dicembre 2026."
+              data-en="Request a national acceleration plan ahead of the 24 December 2026 deadline.">Chiedi un piano
+              nazionale di accelerazione verso la scadenza del 24 dicembre 2026.</li>
+            <li data-it="Sostieni una gestione pubblica e centralizzata dei dati, senza deleghe a fornitori privati."
+              data-en="Support public, centralised data management, without delegating to private providers.">Sostieni
+              una gestione pubblica e centralizzata dei dati, senza deleghe a fornitori privati.</li>
+          </ul>
+          <a href="#hero" class="btn btn-light btn-lg rounded-pill fw-bold" data-it="Agisci ora"
+            data-en="Act now">Agisci ora</a>
+        </div>
+      </div>
+    </section>
 
-</main>
+  </main>
 
-<!-- =========================================================
+  <!-- =========================================================
      FOOTER
      ========================================================= -->
-<footer class="bg-dark text-white-50 py-4">
-  <div class="container d-flex flex-column flex-md-row justify-content-between gap-2 small">
-    <p class="mb-0"
-       data-it="Progetto scolastico — ITIS, anno 2026/2027. Realizzato a scopo didattico."
-       data-en="School project — ITIS, year 2026/2027. Created for educational purposes.">
-      Progetto scolastico — ITIS, anno 2026/2027. Realizzato a scopo didattico.
-    </p>
-    <p class="mb-0 text-white-50 opacity-75"
-       data-it="Fonti: Regolamento (UE) 2024/1183 (eIDAS 2.0); Osservatorio Digital Identity, Politecnico di Milano; dati SPID/CIE, settembre 2026."
-       data-en="Sources: Regulation (EU) 2024/1183 (eIDAS 2.0); Digital Identity Observatory, Politecnico di Milano; SPID/CIE data, September 2026.">
-      Fonti: Regolamento (UE) 2024/1183 (eIDAS 2.0); Osservatorio Digital Identity, Politecnico di Milano; dati SPID/CIE, settembre 2026.
-    </p>
-  </div>
-</footer>
+  <footer class="bg-dark text-white-50 py-4">
+    <div class="container d-flex flex-column flex-md-row justify-content-between gap-2 small">
+      <p class="mb-0" data-it="Progetto scolastico — ITIS, anno 2026/2027. Realizzato a scopo didattico."
+        data-en="School project — ITIS, year 2026/2027. Created for educational purposes.">
+        Progetto scolastico — ITIS, anno 2026/2027. Realizzato a scopo didattico.
+      </p>
+      <p class="mb-0 text-white-50 opacity-75"
+        data-it="Fonti: Regolamento (UE) 2024/1183 (eIDAS 2.0); Osservatorio Digital Identity, Politecnico di Milano; dati SPID/CIE, settembre 2026."
+        data-en="Sources: Regulation (EU) 2024/1183 (eIDAS 2.0); Digital Identity Observatory, Politecnico di Milano; SPID/CIE data, September 2026.">
+        Fonti: Regolamento (UE) 2024/1183 (eIDAS 2.0); Osservatorio Digital Identity, Politecnico di Milano; dati
+        SPID/CIE, settembre 2026.
+      </p>
+    </div>
+  </footer>
 
-<!-- =========================================================
+  <!-- =========================================================
      JAVASCRIPT
      ========================================================= -->
 
-<!-- Bundle JS di Bootstrap Italia: include anche Bootstrap 5 + Popper,
+  <!-- Bundle JS di Bootstrap Italia: include anche Bootstrap 5 + Popper,
      serve per far funzionare il menu "hamburger" su mobile (navbar-toggler). -->
-<script src="https://cdn.jsdelivr.net/npm/bootstrap-italia@2.18.2/dist/js/bootstrap-italia.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap-italia@2.18.2/dist/js/bootstrap-italia.bundle.min.js"></script>
 
-<script>
-  // ---------------------------------------------------------
-  // 1) SMOOTH SCROLL per i link di navigazione interna (#...)
-  //    Intercettiamo il click, calcoliamo la posizione della
-  //    sezione e scrolliamo con animazione nativa del browser.
-  // ---------------------------------------------------------
-  document.querySelectorAll('a[href^="#"]').forEach(function (link) {
-    link.addEventListener('click', function (event) {
-      var targetId = link.getAttribute('href');
-      var target = document.querySelector(targetId);
-      if (!target) return;
-      event.preventDefault();
-      target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  <script>
+    // ---------------------------------------------------------
+    // 1) SMOOTH SCROLL per i link di navigazione interna (#...)
+    //    Intercettiamo il click, calcoliamo la posizione della
+    //    sezione e scrolliamo con animazione nativa del browser.
+    // ---------------------------------------------------------
+    document.querySelectorAll('a[href^="#"]').forEach(function (link) {
+      link.addEventListener('click', function (event) {
+        var targetId = link.getAttribute('href');
+        var target = document.querySelector(targetId);
+        if (!target) return;
+        event.preventDefault();
+        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
 
-      // Se il menu mobile (navbar-collapse) è aperto, lo richiudiamo
-      // dopo il click su una voce, altrimenti resta aperto sopra la sezione.
-      var openMenu = document.querySelector('#navMenu.show');
-      if (openMenu && window.bootstrap) {
-        var bsCollapse = window.bootstrap.Collapse.getOrCreateInstance(openMenu);
-        bsCollapse.hide();
-      }
+        // Se il menu mobile (navbar-collapse) è aperto, lo richiudiamo
+        // dopo il click su una voce, altrimenti resta aperto sopra la sezione.
+        var openMenu = document.querySelector('#navMenu.show');
+        if (openMenu && window.bootstrap) {
+          var bsCollapse = window.bootstrap.Collapse.getOrCreateInstance(openMenu);
+          bsCollapse.hide();
+        }
+      });
     });
-  });
 
-  // ---------------------------------------------------------
-  // 2) FADE-IN ALLO SCROLL
-  //    IntersectionObserver: l'API moderna per sapere quando un
-  //    elemento entra nella parte visibile dello schermo, senza
-  //    dover ascoltare l'evento "scroll" (molto più pesante).
-  // ---------------------------------------------------------
-  var fadeElements = document.querySelectorAll('.fade-section');
+    // ---------------------------------------------------------
+    // 2) FADE-IN ALLO SCROLL
+    //    IntersectionObserver: l'API moderna per sapere quando un
+    //    elemento entra nella parte visibile dello schermo, senza
+    //    dover ascoltare l'evento "scroll" (molto più pesante).
+    // ---------------------------------------------------------
+    var fadeElements = document.querySelectorAll('.fade-section');
 
-  var observer = new IntersectionObserver(function (entries) {
-    entries.forEach(function (entry) {
-      if (entry.isIntersecting) {
-        entry.target.classList.add('is-visible');
-        observer.unobserve(entry.target); // basta mostrarlo una volta
-      }
+    var observer = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+          observer.unobserve(entry.target); // basta mostrarlo una volta
+        }
+      });
+    }, {
+      threshold: 0.15 // si attiva quando il 15% dell'elemento è visibile
     });
-  }, {
-    threshold: 0.15 // si attiva quando il 15% dell'elemento è visibile
-  });
 
-  fadeElements.forEach(function (el) {
-    observer.observe(el);
-  });
-
-  // ---------------------------------------------------------
-  // 3) TOGGLE LINGUA ITALIANO / INGLESE
-  //    Ogni elemento traducibile ha due attributi HTML:
-  //    data-it="testo in italiano" e data-en="text in English".
-  //    Al click sul pulsante, leggiamo l'attributo giusto e lo
-  //    usiamo come nuovo contenuto testuale dell'elemento.
-  // ---------------------------------------------------------
-  var langToggleBtn = document.getElementById('lang-toggle');
-  var langToggleLabel = document.getElementById('lang-toggle-label');
-  var currentLang = 'it'; // lingua iniziale della pagina
-
-  function applyLanguage(lang) {
-    var elements = document.querySelectorAll('[data-it][data-en]');
-    elements.forEach(function (el) {
-      el.textContent = lang === 'en' ? el.getAttribute('data-en') : el.getAttribute('data-it');
+    fadeElements.forEach(function (el) {
+      observer.observe(el);
     });
-    document.documentElement.setAttribute('lang', lang);
-    langToggleLabel.textContent = lang === 'en' ? 'IT' : 'EN'; // mostra la lingua a cui si passerà
-    currentLang = lang;
-  }
 
-  langToggleBtn.addEventListener('click', function () {
-    applyLanguage(currentLang === 'it' ? 'en' : 'it');
-  });
-</script>
+    // ---------------------------------------------------------
+    // 3) TOGGLE LINGUA ITALIANO / INGLESE
+    //    Ogni elemento traducibile ha due attributi HTML:
+    //    data-it="testo in italiano" e data-en="text in English".
+    //    Al click sul pulsante, leggiamo l'attributo giusto e lo
+    //    usiamo come nuovo contenuto testuale dell'elemento.
+    // ---------------------------------------------------------
+    var langToggleBtn = document.getElementById('lang-toggle');
+    var langToggleLabel = document.getElementById('lang-toggle-label');
+    var currentLang = 'it'; // lingua iniziale della pagina
+
+    function applyLanguage(lang) {
+      var elements = document.querySelectorAll('[data-it][data-en]');
+      elements.forEach(function (el) {
+        el.textContent = lang === 'en' ? el.getAttribute('data-en') : el.getAttribute('data-it');
+      });
+      document.documentElement.setAttribute('lang', lang);
+      langToggleLabel.textContent = lang === 'en' ? 'IT' : 'EN'; // mostra la lingua a cui si passerà
+      currentLang = lang;
+    }
+
+    langToggleBtn.addEventListener('click', function () {
+      applyLanguage(currentLang === 'it' ? 'en' : 'it');
+    });
+  </script>
 
 </body>
+
 </html>
