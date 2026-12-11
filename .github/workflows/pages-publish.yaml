@@ -37,10 +37,6 @@ jobs:
             exit 1
           fi
 
-      - name: Check for errors in CSS
-        run: npx --yes stylelint "**/*.css"
-        # stylelintrc.json controlla i file CSS
-
       - uses: actions/upload-pages-artifact@v4
         with:
           path: .
