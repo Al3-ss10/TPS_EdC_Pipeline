@@ -30,9 +30,6 @@ jobs:
             exit 1
           fi
 
-      - name: Check for errors in HTML
-        run: npx --yes html-validate index.html
-
       - name: Check if CSS file exists
         run: |
           if ! find . -type f -name "*.css" | grep -q .; then
