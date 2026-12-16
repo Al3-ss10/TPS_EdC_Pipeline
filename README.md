@@ -1,4 +1,4 @@
-# **file originale**
+
 Il target di questo sito sono i politici, vogliamo creare un sito che porti i politici italiani (ed europei) a prendere la decisione che noi riteniamo migliore.
 
 Vogliamo convincere i politici ad integrare maggiormente l'identità digitale per i seguenti motivi:
