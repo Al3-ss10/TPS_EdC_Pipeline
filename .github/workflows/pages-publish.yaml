@@ -79,3 +79,11 @@ jobs:
             --data-urlencode "phone=${{ secrets.CALLMEBOT_PHONE }}" \
             --data-urlencode "apikey=${{ secrets.CALLMEBOT_API }}" \
             --data-urlencode "text=✅ Deploy completato! Repo: ${{ github.repository }} - Sito: ${{ steps.deployment.outputs.page_url }}"
+
+      - name: Notify WhatsApp - Failure
+        if: failure()
+        run: |
+          curl -s -G "https://api.callmebot.com/whatsapp.php" \
+            --data-urlencode "phone=${{ secrets.CALLMEBOT_PHONE }}" \
+            --data-urlencode "apikey=${{ secrets.CALLMEBOT_API }}" \
+            --data-urlencode "text=❌ Deploy fallito! Repo: ${{ github.repository }} - Sito: ${{ steps.deployment.outputs.page_url }}"
