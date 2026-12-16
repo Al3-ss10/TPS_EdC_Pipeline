@@ -32,7 +32,7 @@ jobs:
 
       - name: Check if CSS file exists
         run: |
-          if ! find . -type f -name "*.css" | grep -q .; then
+          if [ ! -f "./style.css" ]; then
             echo "CSS file not found!"
             exit 1
           fi
