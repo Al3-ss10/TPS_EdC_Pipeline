@@ -77,5 +77,5 @@ jobs:
         run: |
           curl -s -G "https://api.callmebot.com/whatsapp.php" \
             --data-urlencode "phone=${{ secrets.CALLMEBOT_PHONE }}" \
-            --data-urlencode "apikey=${{ secrets.CALLMEBOT_APIKEY }}" \
+            --data-urlencode "apikey=${{ secrets.CALLMEBOT_API }}" \
             --data-urlencode "text=✅ Deploy completato! Repo: ${{ github.repository }} - Sito: ${{ steps.deployment.outputs.page_url }}"
