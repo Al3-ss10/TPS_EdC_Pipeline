@@ -2,9 +2,6 @@
  sono uno studente di un itis e frequesto la classe 4. ho bisogno di un promt che permetta di creare un codice HTML CSS e JS che segua quello indicato nel documento.
 
 
-
-
-
 Ecco un prompt pronto da usare (va bene sia con Claude che con altri modelli) per generare il sito a partire dal contenuto del tuo documento.
 
 Tecnica usata: prompt combinato role + contextual + output specification — niente few-shot perché il compito è generativo e creativo, non di classificazione, quindi gli esempi rigidi limiterebbero la qualità del risultato. Dato che chiederai probabilmente più iterazioni (modifiche di stile, aggiunta di sezioni), ti conviene tenere traccia delle versioni.
