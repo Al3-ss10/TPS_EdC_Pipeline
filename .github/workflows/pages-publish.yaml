@@ -84,4 +84,17 @@ jobs:
         if: failure()
         run: |
           curl -s -X POST "https://api.telegram.org/bot${{ secrets.TELEGRAM_BOT_TOKEN }}/sendMessage" -d chat_id="${{ secrets.TELEGRAM_CHAT_ID }}" -d parse_mode="HTML" -d text="❌ Deploy fallito!%0A%0ARepo: ${{ github.repository }}%0AAutore: ${{ github.actor }}%0AControlla i log su GitHub Actions."
+      
+      - name: Notify Discord - Success
+        if: success()
+        run: |
+          curl -s -X POST "${{ secrets.DISCORD_WEBHOOK_URL }}" \
+            -H "Content-Type: application/json" \
+            -d "{\"content\": \"✅ **Deploy completato!**\\nRepo: ${{ github.repository }}\\nAutore: ${{ github.actor }}\\nSito: ${{ steps.deployment.outputs.page_url }}\"}"
  
+      - name: Notify Discord - Failure
+        if: failure()
+        run: |
+          curl -s -X POST "${{ secrets.DISCORD_WEBHOOK_URL }}" \
+            -H "Content-Type: application/json" \
+            -d "{\"content\": \"❌ **Deploy fallito!**\\nRepo: ${{ github.repository }}\\nAutore: ${{ github.actor }}\\nControlla i log su GitHub Actions.\"}"
